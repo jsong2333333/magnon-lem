@@ -1,0 +1,10 @@
+__pycache__
+.pytest_cache
+data
+runs
+results
+figs
+logs
+legacy
+runs_subset
+results_subset
