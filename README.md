@@ -9,7 +9,7 @@ a probe from a short observed history, trained with an optional LLG residual los
 pip install -r requirements.txt
 ```
 
-Download `magnon_lem_data.zip` from the Zenodo data record and unzip it in the repository root. This fills `data/`.
+Download `magnon_lem_data.zip` from https://doi.org/10.5281/zenodo.24869562 and unzip it in the repository root. This fills `data/`.
 
 ## Train
 
